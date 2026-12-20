@@ -43,15 +43,15 @@ export const links: LinkItem[] = [
     icon: 'whatsapp',
     external: true,
   },
-  /*{
-    id: 'website',
-    title: 'Site institucional',
-    description: 'Conheça nossa empresa e soluções',
-    url: 'https://seudominio.com.br',
+  {
+    id: 'mapa_interativo',
+    title: 'Mapa Interativo Una - Bahia',
+    description: 'Conheça nosso mapa interativo do nosso municipio',
+    url: 'https://chagno-analytics-mapa-obras-una-ba.charlesmagnodev.workers.dev/',
     icon: 'globe',
     external: true,
   },
-  {
+  /*{
     id: 'store',
     title: 'Loja online',
     description: 'Explore nossos produtos',
